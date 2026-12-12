@@ -1,8 +1,8 @@
 import { i as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 import { t as PageHeader } from "./page-header-BdriijrC.mjs";
 import { t as useSiteSettings } from "./site-settings-Dh6LtXyz.mjs";
-import { t as EmbeddedForm } from "./embedded-form-304aTNlN.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/join-reJhyfsH.js
+import { t as EmbeddedForm } from "./embedded-form-BdLUbdIF.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/join-Dmp2U62n.js
 var import_jsx_runtime = require_jsx_runtime();
 function JoinPage() {
 	const { joinFormUrl } = useSiteSettings();

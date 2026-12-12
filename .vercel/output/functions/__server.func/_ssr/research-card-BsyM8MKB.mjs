@@ -1,6 +1,6 @@
 import { i as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
 import { t as researchPresentation } from "./public-links-DDM9MUFJ.mjs";
-import { s as ArrowUpRight } from "../_libs/lucide-react.mjs";
+import { c as ArrowUpRight } from "../_libs/lucide-react.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/research-card-BsyM8MKB.js
 var import_jsx_runtime = require_jsx_runtime();
 function ResearchCard({ paper }) {

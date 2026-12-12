@@ -1,5 +1,5 @@
-import { n as createMiddleware, r as createStart, t as createCsrfMiddleware } from "./createStart-CwsVyYmR.mjs";
 import { t as renderErrorPage } from "./ssr.mjs";
+import { n as createMiddleware, r as createStart, t as createCsrfMiddleware } from "./createStart-CwsVyYmR.mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/start-BUDKjBD5.js
 var errorMiddleware = createMiddleware().server(async ({ next }) => {
 	try {

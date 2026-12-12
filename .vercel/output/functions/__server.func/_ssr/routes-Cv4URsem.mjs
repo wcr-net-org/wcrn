@@ -2,7 +2,7 @@ import { i as __toESM } from "../_runtime.mjs";
 import { i as require_jsx_runtime, r as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { a as useResearch, i as useProjects, o as useStories, r as useGallery } from "./use-content-Du4KRs5M.mjs";
 import { t as useSiteSettings } from "./site-settings-Dh6LtXyz.mjs";
-import { c as ArrowRight, i as Instagram, r as Linkedin } from "../_libs/lucide-react.mjs";
+import { i as Instagram, l as ArrowRight, r as Linkedin } from "../_libs/lucide-react.mjs";
 import { t as ResearchCard } from "./research-card-BsyM8MKB.mjs";
 import { v as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 //#region node_modules/.nitro/vite/services/ssr/assets/routes-Cv4URsem.js

@@ -3,8 +3,8 @@ import { i as require_jsx_runtime, r as require_react } from "../_libs/react+tan
 import { t as PageHeader } from "./page-header-BdriijrC.mjs";
 import { r as useGallery } from "./use-content-Du4KRs5M.mjs";
 import { t as useSiteSettings } from "./site-settings-Dh6LtXyz.mjs";
-import { t as EmbeddedForm } from "./embedded-form-304aTNlN.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/gallery-B1DSP312.js
+import { t as EmbeddedForm } from "./embedded-form-BdLUbdIF.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/gallery-D5id5KKv.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var PAGE_SIZE = 12;

@@ -1,4 +1,4 @@
-import{a as e,f as t,i as n,o as r}from"./index-DIuSazA3.js";var i=[],a=[],o=[],s=[],c=[],l=[`Marine`,`Megafauna`,`Birds`,`Herpetology`,`Botany`,`Ecology`],u={staleTime:300*1e3,gcTime:1800*1e3,retry:1,refetchOnWindowFocus:!1};function d(e,t){return Array.isArray(e)&&e.length>0?e:t}var f=`*[_type == "research"] | order(coalesce(date, _createdAt) desc){
+import{a as e,f as t,i as n,o as r}from"./index-CkNWzOq4.js";var i=[],a=[],o=[],s=[],c=[],l=[`Marine`,`Megafauna`,`Birds`,`Herpetology`,`Botany`,`Ecology`],u={staleTime:300*1e3,gcTime:1800*1e3,retry:1,refetchOnWindowFocus:!1};function d(e,t){return Array.isArray(e)&&e.length>0?e:t}var f=`*[_type == "research"] | order(coalesce(date, _createdAt) desc){
   "id": _id,
   title,
   author,

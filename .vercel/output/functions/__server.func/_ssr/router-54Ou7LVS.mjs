@@ -4,10 +4,10 @@ import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
 import { t as useSiteSettings } from "./site-settings-Dh6LtXyz.mjs";
 import { i as Instagram, n as Menu, r as Linkedin, t as X } from "../_libs/lucide-react.mjs";
 import { _ as createRootRouteWithContext, d as HeadContent, g as createFileRoute, h as lazyRouteComponent, m as Outlet, p as createRouter, u as Scripts, v as Link, y as useRouter } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-kNvQZs3Z.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-54Ou7LVS.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var styles_default = "/assets/styles-DZ0pqjQw.css";
+var styles_default = "/assets/styles-CIarKwGj.css";
 function reportLovableError(error, context = {}) {
 	if (typeof window === "undefined") return;
 	window.__lovableEvents?.captureException?.(error, {
@@ -490,7 +490,7 @@ var Route$7 = createFileRoute("/about")({
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$6, "component")
 });
-var $$splitComponentImporter$5 = () => import("./gallery-B1DSP312.mjs");
+var $$splitComponentImporter$5 = () => import("./gallery-D5id5KKv.mjs");
 var Route$6 = createFileRoute("/gallery")({
 	head: () => ({ meta: [
 		{ title: "Gallery" },
@@ -509,7 +509,7 @@ var Route$6 = createFileRoute("/gallery")({
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$5, "component")
 });
-var $$splitComponentImporter$4 = () => import("./join-reJhyfsH.mjs");
+var $$splitComponentImporter$4 = () => import("./join-Dmp2U62n.mjs");
 var Route$5 = createFileRoute("/join")({
 	head: () => ({ meta: [
 		{ title: "Join Us" },
@@ -645,7 +645,7 @@ var Route$1 = createFileRoute("/sitemap.xml")({ server: { handlers: { GET: async
 		"Cache-Control": "public, max-age=3600"
 	} });
 } } } });
-var $$splitComponentImporter = () => import("./stories-CxppUm9p.mjs");
+var $$splitComponentImporter = () => import("./stories-DPK6hW0V.mjs");
 var Route = createFileRoute("/stories")({
 	head: () => ({ meta: [
 		{ title: "Stories" },
