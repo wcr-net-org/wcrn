@@ -25,23 +25,29 @@ export default defineType({
       title: "Join Us — Google or Microsoft Forms URL",
       type: "url",
       description:
-        "Paste the full public respondent or embed URL (not a shortened link or editor URL). The form is displayed inside the website.",
+        "Optional external fallback when native email forms are not available. Use a public respondent URL, not an editor link.",
     }),
     defineField({
       name: "submitStoryFormUrl",
       title: "Submit a Story — Google or Microsoft Forms URL",
       type: "url",
-      description: "Paste the full public respondent or embed URL, not a shortened link.",
+      description:
+        "Optional external fallback. Use a public respondent URL, not an editor link.",
     }),
     defineField({
       name: "submitCaptureFormUrl",
       title: "Submit a Capture — Google or Microsoft Forms URL",
       type: "url",
-      description: "Paste the full public respondent or embed URL, not a shortened link.",
+      description:
+        "Optional external fallback. Use a public respondent URL, not an editor link.",
     }),
   ],
   preview: {
     select: { subtitle: "contactEmail", media: "logo" },
-    prepare: ({ subtitle, media }) => ({ title: "Site Settings", subtitle, media }),
+    prepare: ({ subtitle, media }) => ({
+      title: "Site Settings",
+      subtitle,
+      media,
+    }),
   },
 });

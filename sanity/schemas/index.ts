@@ -5,4 +5,14 @@ import project from "./project";
 import founder from "./founder";
 import siteSettings from "./siteSettings";
 
-export const schemaTypes = [siteSettings, research, story, galleryEntry, project, founder];
+import submissionForm from "./submissionForm";
+
+export const schemaTypes = [
+  siteSettings,
+  research,
+  story,
+  galleryEntry,
+  project,
+  founder,
+  submissionForm,
+];
