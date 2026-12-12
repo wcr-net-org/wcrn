@@ -136,11 +136,22 @@ function HomePage() {
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-6">
           {gallery.map((g) => (
             <figure key={g.id} className="overflow-hidden rounded-md">
-              <div
-                className="aspect-square w-full"
-                style={{ backgroundColor: g.colorSeed }}
-                aria-label={`Placeholder tile for ${g.species}`}
-              />
+              {g.imageUrl ? (
+                <img
+                  src={g.imageUrl}
+                  alt={g.species}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-square w-full object-cover"
+                />
+              ) : (
+                <div
+                  className="aspect-square w-full"
+                  style={{ backgroundColor: g.colorSeed }}
+                  role="img"
+                  aria-label={`Image unavailable for ${g.species}`}
+                />
+              )}
               <figcaption className="mt-2 truncate text-xs text-muted-foreground">
                 {g.species}
               </figcaption>
